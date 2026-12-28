@@ -45,7 +45,7 @@ Frontend Developer · 박소희
     <td width="50%" valign="top">
       <a href="https://sohee9010.github.io/Portfolio_HINT/"><img src="assets/hint-hub.jpg" alt="HINT 포트폴리오 허브" width="100%"></a>
       <br><br>
-      <b>HINT 포트폴리오 허브</b><br>
+      <b>현대자동차 HINT 포트폴리오 허브</b><br>
       <sub>개인 · 2026</sub>
       <p>HINT 과정의 학습 기록 사이트입니다. Google Apps Script와 GitHub API로 작성한 기록을 사이트에 자동 반영합니다.</p>
       <code>HTML</code> <code>Apps Script</code> <code>GitHub API</code><br>
