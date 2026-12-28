@@ -13,6 +13,17 @@ Frontend Developer · 박소희
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://soroksorok-landing.vercel.app/"><img src="assets/soroksorok.webp" alt="소록소록 랜딩페이지. 낱말이 휴대폰 속으로 떨어지고 고른 낱말에 따라 풍경이 바뀐다" width="100%"></a>
+      <br><br>
+      <b>소록소록</b><br>
+      <sub>개인 · 토스 미니앱 출시 · 2026</sub>
+      <p>하루에 하나씩 우리말을 만나고, 뭉뚱그린 감정 표현을 더 꼭 맞는 낱말로 바꿔 적는 감정 일기입니다. 실제 앱을 휴대폰 안에서 눌러 보는 체험형 랜딩페이지도 함께 만들었습니다.</p>
+      <code>React</code> <code>TypeScript</code> <code>앱인토스</code> <code>Three.js</code><br>
+      <a href="https://soroksorok-landing.vercel.app/">Landing</a> · <a href="https://sohee9010.github.io/soroksorok/">Demo</a> · <a href="https://github.com/sohee9010/soroksorok">Repository</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/sohee9010/tictoccroc-ab-progress"><img src="assets/tictoccroc.jpg" alt="째깍섬 상세페이지 UX 개선" width="100%"></a>
       <br><br>
