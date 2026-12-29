@@ -39,13 +39,13 @@ Frontend Developer · 박소희
       <a href="https://github.com/sohee9010/tictoccroc-ab-progress">Repository</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sohee9010/shopping-mall-website"><img src="assets/shopping-mall.jpg" alt="백화점 통합 관리 플랫폼" width="100%"></a>
+      <a href="https://github.com/sohee9010/shopping-mall-website"><img src="assets/shopping-mall.jpg" alt="ÉTAGE 백화점 통합 관리 플랫폼" width="100%"></a>
       <br><br>
-      <b>백화점 통합 관리 플랫폼</b><br>
-      <sub>KDT 팀 프로젝트 · 4인 팀장 · 2025</sub>
-      <p>상품 탐색부터 장바구니, 토스페이먼츠 결제, 관리자 페이지까지 갖춘 이커머스입니다.</p>
+      <b>ÉTAGE — 백화점 통합 관리 플랫폼</b><br>
+      <sub>KDT 4인 팀 프로젝트(팀장) · 2025 → 개인 고도화 · 2026</sub>
+      <p>쇼핑·결제부터 입점사·본사 관리까지 갖춘 이커머스입니다. 팀 프로젝트가 끝난 뒤 혼자 사라진 DB를 복원하고, 주문 금액 조작과 재고 초과 판매 등 문제 20건을 재현해 고쳤습니다.</p>
       <code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Tailwind CSS</code><br>
-      <a href="https://github.com/sohee9010/shopping-mall-website">Repository</a> · <a href="https://shopping-mall-website.vercel.app">Demo</a>
+      <a href="https://github.com/sohee9010/shopping-mall-website">Repository</a> · <a href="https://sohee9010.github.io/shopping-mall-website/">Demo</a>
     </td>
   </tr>
   <tr>
